@@ -1,0 +1,449 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Infografía interactiva completa sobre navegadores web, buscadores y técnicas de búsqueda avanzada.">
+  <title>Rastrea mejor · Navegadores & buscadores</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#inicio"><span class="brand-mark">//</span><span>RASTREA<br><b>MEJOR</b></span></a>
+    <nav class="nav" aria-label="Navegación principal">
+      <a href="#navegadores">Navegadores</a>
+      <a href="#buscadores">Buscadores</a>
+      <a href="#laboratorio">Laboratorio</a>
+      <a href="#funcionamiento">Cómo funciona</a>
+      <a href="#seguridad">Seguridad</a>
+    </nav>
+    <div class="edition"><span class="live-dot"></span> edición 01 · 2026</div>
+  </header>
+
+  <main id="inicio">
+    <section class="hero section-pad">
+      <div class="hero-copy reveal">
+        <p class="eyebrow">Mapa de la web <span>↗</span></p>
+        <h1>Dos puertas.<br><em>Una web</em> infinita.</h1>
+        <p class="hero-lede">Entiende qué herramienta te lleva a Internet y cuál encuentra lo que buscas. Después, aprende a pedir resultados con mucha más precisión.</p>
+        <a class="jump-link" href="#navegadores">Explorar el mapa <span>↓</span></a>
+      </div>
+      <div class="hero-visual reveal delay-1" aria-label="Diagrama: navegador, web y buscador">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="node node-browser"><span class="node-icon">◉</span><small>NAVEGADOR</small><strong>abre</strong></div>
+        <div class="node node-web"><span class="node-icon">✦</span><small>WEB</small><strong>conecta</strong></div>
+        <div class="node node-search"><span class="node-icon">⌕</span><small>BUSCADOR</small><strong>encuentra</strong></div>
+        <span class="connector c-one">01</span><span class="connector c-two">02</span>
+      </div>
+    </section>
+
+    <section class="definition-strip section-pad reveal">
+      <div class="definition"><span class="number">01</span><div><h2>Navegador</h2><p>El programa que interpreta y muestra páginas web. Es tu <b>vehículo</b>.</p></div></div>
+      <div class="divider"></div>
+      <div class="definition"><span class="number accent-number">02</span><div><h2>Buscador</h2><p>El servicio que indexa páginas y responde a tus consultas. Es tu <b>brújula</b>.</p></div></div>
+    </section>
+
+    <section id="navegadores" class="section-pad content-section">
+      <div class="section-heading reveal"><div><p class="eyebrow">01 · El vehículo</p><h2>Elige tu <em>ventana</em></h2></div><p class="section-note">Todos hacen lo esencial. La diferencia está en el ecosistema, la privacidad y el rendimiento.</p></div>
+      
+      <div class="browser-features-grid reveal">
+        <div class="feature-card">
+          <div class="feature-icon">速度</div>
+          <h4>Rendimiento</h4>
+          <p>Cada navegador gestiona la memoria y CPU de forma diferente. Chrome consume más RAM pero es rápido; Firefox optimiza para dispositivos con menos recursos.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">🔒</div>
+          <h4>Privacidad</h4>
+          <p>Firefox y Brave bloquean rastreadores por defecto. Chrome recopila datos para mejorar servicios. Edge permite configuración estricta de privacidad.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">🔄</div>
+          <h4>Sincronización</h4>
+          <p>Chrome sincroniza con cuentas Google; Edge con Microsoft; Safari con iCloud. Firefox usa su propia nube para contraseñas y pestañas.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">🧩</div>
+          <h4>Extensiones</h4>
+          <p>Todos soportan extensiones, pero Chrome tiene la tienda más grande. Firefox permite modificaciones más profundas del navegador.</p>
+        </div>
+      </div>
+
+      <div class="browser-layout">
+        <div class="browser-list reveal" role="tablist" aria-label="Navegadores">
+          <button class="browser-tab active" data-browser="chrome" role="tab" aria-selected="true"><span class="browser-logo chrome">C</span><span>Google Chrome</span><small>ecosistema</small><b>→</b></button>
+          <button class="browser-tab" data-browser="firefox" role="tab" aria-selected="false"><span class="browser-logo firefox">F</span><span>Mozilla Firefox</span><small>privacidad</small><b>→</b></button>
+          <button class="browser-tab" data-browser="edge" role="tab" aria-selected="false"><span class="browser-logo edge">e</span><span>Microsoft Edge</span><small>productividad</small><b>→</b></button>
+          <button class="browser-tab" data-browser="safari" role="tab" aria-selected="false"><span class="browser-logo safari">◈</span><span>Safari</span><small>eficiencia</small><b>→</b></button>
+          <button class="browser-tab" data-browser="opera" role="tab" aria-selected="false"><span class="browser-logo opera">O</span><span>Opera</span><small>personalización</small><b>→</b></button>
+        </div>
+        <article class="browser-detail reveal delay-1" aria-live="polite">
+          <div class="detail-top"><span id="detail-tag" class="tag">MÁS USADO</span><span id="detail-share" class="share">≈ 68.9% · mundial</span></div>
+          <div class="browser-screenshot">
+            <div class="screenshot-bar">
+              <div class="screenshot-dots"><span></span><span></span><span></span></div>
+              <div class="screenshot-url">google.com</div>
+            </div>
+            <div class="screenshot-content" id="screenshot-content">
+              <div class="screenshot-toolbar">
+                <div class="toolbar-buttons"><button>←</button><button>→</button><button>↻</button></div>
+                <div class="toolbar-search">google.com</div>
+                <div class="toolbar-icons"><span>⭐</span><span>⋮</span></div>
+              </div>
+              <div class="screenshot-body">
+                <div class="screenshot-logo">Google</div>
+                <div class="screenshot-search-box">
+                  <span>🔍</span>
+                  <div class="search-text" id="search-text">Buscar en Google</div>
+                </div>
+                <div class="screenshot-buttons">
+                  <button>Buscar con Google</button>
+                  <button>Voy a tener suerte</button>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="detail-icon" id="detail-icon">C</div><h3 id="detail-title">Google Chrome</h3><p id="detail-description">Velocidad, compatibilidad y sincronización con Google. Una opción familiar para quienes viven entre pestañas, contraseñas y dispositivos conectados.</p>
+          <div class="detail-chips" id="detail-chips"><span>rápido</span><span>extensiones</span><span>sincroniza</span></div>
+          <div class="why"><span>¿Por qué se usa?</span><b id="detail-why">Funciona bien con casi cualquier sitio.</b></div>
+        </article>
+      </div>
+
+      <div class="browser-comparison reveal">
+        <h3>Comparativa rápida</h3>
+        <div class="comparison-table">
+          <div class="comparison-row header">
+            <div class="comparison-cell">Navegador</div>
+            <div class="comparison-cell">Motor</div>
+            <div class="comparison-cell">RAM Promedio</div>
+            <div class="comparison-cell">Privacidad</div>
+            <div class="comparison-cell">Ideal para</div>
+          </div>
+          <div class="comparison-row">
+            <div class="comparison-cell"><span class="browser-logo chrome">C</span> Chrome</div>
+            <div class="comparison-cell">Blink</div>
+            <div class="comparison-cell">~800 MB</div>
+            <div class="comparison-cell">Media</div>
+            <div class="comparison-cell">Uso general, extensiones</div>
+          </div>
+          <div class="comparison-row">
+            <div class="comparison-cell"><span class="browser-logo firefox">F</span> Firefox</div>
+            <div class="comparison-cell">Gecko</div>
+            <div class="comparison-cell">~600 MB</div>
+            <div class="comparison-cell">Alta</div>
+            <div class="comparison-cell">Privacidad, personalización</div>
+          </div>
+          <div class="comparison-row">
+            <div class="comparison-cell"><span class="browser-logo edge">e</span> Edge</div>
+            <div class="comparison-cell">Blink</div>
+            <div class="comparison-cell">~700 MB</div>
+            <div class="comparison-cell">Media-Alta</div>
+            <div class="comparison-cell">Productividad Windows</div>
+          </div>
+          <div class="comparison-row">
+            <div class="comparison-cell"><span class="browser-logo safari">◈</span> Safari</div>
+            <div class="comparison-cell">WebKit</div>
+            <div class="comparison-cell">~500 MB</div>
+            <div class="comparison-cell">Alta</div>
+            <div class="comparison-cell">Dispositivos Apple</div>
+          </div>
+          <div class="comparison-row">
+            <div class="comparison-cell"><span class="browser-logo opera">O</span> Opera</div>
+            <div class="comparison-cell">Blink</div>
+            <div class="comparison-cell">~650 MB</div>
+            <div class="comparison-cell">Media</div>
+            <div class="comparison-cell">Personalización, VPN</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="buscadores" class="searchers-section section-pad">
+      <div class="section-heading reveal"><div><p class="eyebrow">02 · La brújula</p><h2>¿Quién <em>encuentra</em>?</h2></div><p class="section-note">Un buscador no es una página web: es un índice que ordena millones de páginas para responder a una pregunta.</p></div>
+      
+      <div class="searcher-grid reveal">
+        <article class="searcher-card google-card">
+          <div class="searcher-head"><span class="searcher-symbol">G</span><span class="searcher-label">Google Search</span><span class="pill">líder</span></div>
+          <div class="big-stat">89.6<sup>%</sup></div>
+          <div class="stat-label">participación mundial aproximada</div>
+          <div class="bar"><span style="width:89.6%"></span></div>
+          <div class="searcher-screenshot">
+            <div class="search-screenshot-bar">
+              <div class="search-dots"><span></span><span></span><span></span></div>
+              <div class="search-url">google.com/search?q=navegadores</div>
+            </div>
+            <div class="search-screenshot-body">
+              <div class="search-results-header">
+                <span class="search-filter active">Todos</span>
+                <span class="search-filter">Imágenes</span>
+                <span class="search-filter">Videos</span>
+                <span class="search-filter">Noticias</span>
+              </div>
+              <div class="search-result-item">
+                <div class="result-url">www.ejemplo.com/navegadores-web</div>
+                <div class="result-title">Los mejores navegadores web del 2026</div>
+                <div class="result-snippet">Comparativa completa de navegadores con análisis de rendimiento, privacidad y funciones...</div>
+              </div>
+              <div class="search-result-item">
+                <div class="result-url">www.wikipedia.org/wiki/Navegador_web</div>
+                <div class="result-title">Navegador web - Wikipedia</div>
+                <div class="result-snippet">Un navegador web es un software para acceder a información en la World Wide Web...</div>
+              </div>
+            </div>
+          </div>
+          <p>Respuestas muy amplias, mapas, imágenes, noticias y una enorme red de servicios conectados.</p>
+          <div class="searcher-features">
+            <div class="sf-item"><strong>Intellectual AI:</strong> Respuestas generadas por IA directamente en resultados</div>
+            <div class="sf-item"><strong>Knowledge Graph:</strong> Tarjetas de información rápida sobre personas, lugares, cosas</div>
+            <div class="sf-item"><strong>Featured Snippets:</strong> Fragmentos destacados en la parte superior</div>
+          </div>
+        </article>
+        
+        <article class="searcher-card bing-card">
+          <div class="searcher-head"><span class="searcher-symbol">b</span><span class="searcher-label">Microsoft Bing</span><span class="pill cool">alternativa</span></div>
+          <div class="big-stat">4.1<sup>%</sup></div>
+          <div class="stat-label">participación mundial aproximada</div>
+          <div class="bar"><span style="width:4.1%"></span></div>
+          <div class="searcher-screenshot">
+            <div class="search-screenshot-bar bing">
+              <div class="search-dots"><span></span><span></span><span></span></div>
+              <div class="search-url">bing.com/search?q=navegadores</div>
+            </div>
+            <div class="search-screenshot-body bing">
+              <div class="search-results-header">
+                <span class="search-filter active">Todos</span>
+                <span class="search-filter">Imágenes</span>
+                <span class="search-filter">Videos</span>
+                <span class="search-filter">Mapas</span>
+              </div>
+              <div class="search-result-item">
+                <div class="result-url">www.ejemplo.com/navegadores</div>
+                <div class="result-title">Navegadores web - Guía completa</div>
+                <div class="result-snippet">Información detallada sobre los principales navegadores y sus características...</div>
+              </div>
+              <div class="search-result-item">
+                <div class="result-url">www.microsoft.com/edge</div>
+                <div class="result-title">Microsoft Edge - Navegador moderno</div>
+                <div class="result-snippet">Descubre Edge, el navegador rápido y seguro de Microsoft con IA integrada...</div>
+              </div>
+            </div>
+          </div>
+          <p>Se integra con Windows y Microsoft 365; destaca por sus respuestas visuales e integración con Copilot.</p>
+          <div class="searcher-features">
+            <div class="sf-item"><strong>Copilot IA:</strong> Asistente integrado para respuestas conversacionales</div>
+            <div class="sf-item"><strong>Visual Search:</strong> Búsqueda por imágenes con reconocimiento de objetos</div>
+            <div class="sf-item"><strong>Rewards:</strong> Programa de puntos por usar el buscador</div>
+          </div>
+        </article>
+
+        <article class="searcher-card duckduckgo-card">
+          <div class="searcher-head"><span class="searcher-symbol">🦆</span><span class="searcher-label">DuckDuckGo</span><span class="pill privacy">privacidad</span></div>
+          <div class="big-stat">0.7<sup>%</sup></div>
+          <div class="stat-label">participación mundial aproximada</div>
+          <div class="bar"><span style="width:0.7%"></span></div>
+          <div class="searcher-screenshot">
+            <div class="search-screenshot-bar duckduckgo">
+              <div class="search-dots"><span></span><span></span><span></span></div>
+              <div class="search-url">duckduckgo.com/?q=navegadores</div>
+            </div>
+            <div class="search-screenshot-body duckduckgo">
+              <div class="search-results-header">
+                <span class="search-filter active">Todas</span>
+                <span class="search-filter">Imágenes</span>
+                <span class="search-filter">Vídeos</span>
+                <span class="search-filter">Noticias</span>
+              </div>
+              <div class="search-result-item">
+                <div class="result-url">www.ejemplo.com/navegadores</div>
+                <div class="result-title">Los mejores navegadores para privacidad</div>
+                <div class="result-snippet">Comparativa de navegadores enfocados en protección de datos personales...</div>
+              </div>
+            </div>
+          </div>
+          <p>No rastrea tus búsquedas ni crea perfiles de usuario. Ideal para quienes priorizan la privacidad.</p>
+          <div class="searcher-features">
+            <div class="sf-item"><strong>Sin rastreo:</strong> No guarda historial ni cookies de búsqueda</div>
+            <div class="sf-item"><strong>Bangs:</strong> Atajos para buscar directamente en sitios específicos (!w para Wikipedia)</div>
+            <div class="sf-item"><strong>Filtro de tracking:</strong> Bloquea rastreadores de sitios visitados</div>
+          </div>
+        </article>
+      </div>
+
+      <p class="source-note">Participación de buscadores, todos los dispositivos, mundo · promedio aproximado de los últimos 12 meses (StatCounter, jul. 2025–jul. 2026).</p>
+
+      <div class="search-engines-comparison reveal">
+        <h3>¿Cómo eligen los buscadores qué mostrarte?</h3>
+        <div class="ranking-factors">
+          <div class="factor">
+            <div class="factor-number">1</div>
+            <div class="factor-content">
+              <h4>Relevancia</h4>
+              <p>Analizan si el contenido coincide con tu búsqueda usando palabras clave, sinónimos y contexto semántico.</p>
+            </div>
+          </div>
+          <div class="factor">
+            <div class="factor-number">2</div>
+            <div class="factor-content">
+              <h4>Autoridad</h4>
+              <p>Páginas con más enlaces de otros sitios confiables se consideran más importantes (PageRank).</p>
+            </div>
+          </div>
+          <div class="factor">
+            <div class="factor-number">3</div>
+            <div class="factor-content">
+              <h4>Experiencia de usuario</h4>
+              <p>Sitios rápidos, móviles y fáciles de navegar obtienen mejor posicionamiento.</p>
+            </div>
+          </div>
+          <div class="factor">
+            <div class="factor-number">4</div>
+            <div class="factor-content">
+              <h4>Frescura</h4>
+              <p>Contenido actualizado recibe prioridad, especialmente en noticias y eventos.</p>
+            </div>
+          </div>
+          <div class="factor">
+            <div class="factor-number">5</div>
+            <div class="factor-content">
+              <h4>Contexto personal</h4>
+              <p>Ubicación, historial y dispositivo influyen en los resultados que ves.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="laboratorio" class="lab-section section-pad">
+      <div class="section-heading reveal"><div><p class="eyebrow">03 · El método</p><h2>Habla en <em>código</em></h2></div><p class="section-note">Combina truncamientos y operadores Booleanos para ampliar, unir o acotar el territorio de tu búsqueda.</p></div>
+      <div class="lab-grid">
+        <div class="tool-panel reveal">
+          <div class="tool-tabs"><button class="tool-tab active" data-tool="boolean">Booleanos</button><button class="tool-tab" data-tool="truncation">Truncamiento</button><button class="tool-tab" data-tool="advanced">Avanzados</button></div>
+          <div class="tool-content active" id="boolean-content"><p class="tool-kicker">Conectan ideas</p><h3>AND · OR · NOT</h3><p>Deciden si quieres que aparezcan <b>ambos términos</b>, cualquiera de ellos o si necesitas excluir una palabra.</p><div class="operator-row"><button data-query="cambio climático AND océanos" data-explain="AND exige que los dos conceptos aparezcan."><b>AND</b><span>une</span></button><button data-query="energía solar OR eólica" data-explain="OR acepta una opción o la otra (o ambas)."><b>OR</b><span>amplía</span></button><button data-query="jaguar NOT automóvil" data-explain="NOT elimina resultados que contengan ese término."><b>NOT</b><span>excluye</span></button></div></div>
+          <div class="tool-content" id="truncation-content"><p class="tool-kicker">Deja una puerta abierta</p><h3>educ* → educación</h3><p>En catálogos, bases académicas y buscadores compatibles, el asterisco reemplaza letras de una raíz. Úsalo para encontrar variaciones de una misma palabra y revisa la ayuda del servicio.</p><div class="trunc-examples"><button data-query="educ*" data-explain="La raíz educ puede devolver educación, educativo, educador...">educ*</button><button data-query="bibliotec*" data-explain="La raíz bibliotec puede devolver biblioteca, bibliotecario...">bibliotec*</button><button data-query="sustainab*" data-explain="Útil para variaciones en inglés como sustainable, sustainability...">sustainab*</button></div></div>
+          <div class="tool-content" id="advanced-content"><p class="tool-kicker">Búsqueda precisa</p><h3>Operadores especiales</h3><p>Muchos buscadores permiten operadores especiales para acotar resultados de forma muy específica.</p><div class="advanced-operators">
+            <button data-query="site:google.com navegadores" data-explain="site: restringe la búsqueda a un dominio específico."><b>site:</b><span>dominio</span></button>
+            <button data-query="intitle:python tutorial" data-explain="intitle: busca palabras que aparezcan en el título."><b>intitle:</b><span>título</span></button>
+            <button data-query="filetype:pdf machine learning" data-explain="filetype: filtra por tipo de archivo."><b>filetype:</b><span>archivo</span></button>
+            <button data-query='"machine learning" 2024' data-explain="Las comillas buscan la frase exacta."><b>"..."</b><span>frase exacta</span></button>
+            <button data-query="before:2024 after:2020 inteligencia artificial" data-explain="before: y after: filtran por fechas."><b>before:/after:</b><span>fechas</span></button>
+          </div></div>
+        </div>
+        <div class="query-panel reveal delay-1"><div class="query-label"><span class="signal"></span> PRUEBA UNA CONSULTA</div><div class="query-input-wrap"><input id="query-input" type="text" value="cambio climático AND océanos" aria-label="Consulta de búsqueda"><button id="clear-query" aria-label="Limpiar consulta">×</button></div><div class="query-result"><span class="result-arrow">↳</span><div><p id="query-explain">AND exige que los dos conceptos aparezcan.</p><strong id="query-preview">Resultados sobre cambio climático y océanos</strong></div></div><div class="quick-tip"><span>TIP RÁPIDO</span><p>Las comillas buscan una frase exacta: <b>"energía renovable"</b></p></div></div>
+      </div>
+    </section>
+
+    <section id="funcionamiento" class="howitworks-section section-pad">
+      <div class="section-heading reveal"><div><p class="eyebrow">04 · El mecanismo</p><h2>Cómo funciona un <em>motor de búsqueda</em></h2></div><p class="section-note">Detrás de cada búsqueda hay un proceso complejo que tarda menos de un segundo en ejecutarse.</p></div>
+      
+      <div class="process-timeline reveal">
+        <div class="process-step">
+          <div class="step-number">1</div>
+          <div class="step-content">
+            <h4>Rastreo (Crawling)</h4>
+            <p>Bots automáticos (como Googlebot) recorren la web siguiendo enlaces de página en página, descubriendo contenido nuevo y actualizado.</p>
+            <div class="step-visual">
+              <div class="crawl-animation">
+                <div class="crawl-dot"></div>
+                <div class="crawl-links">
+                  <span>A → B → C</span>
+                  <span>D → E</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="process-step">
+          <div class="step-number">2</div>
+          <div class="step-content">
+            <h4>Indexación</h4>
+            <p>El contenido encontrado se analiza y almacena en una enorme base de datos (índice). Se procesan texto, imágenes, videos y metadatos.</p>
+            <div class="step-visual">
+              <div class="index-visual">
+                <div class="index-items">
+                  <span>📄 Texto</span>
+                  <span>🖼️ Imágenes</span>
+                  <span>🎥 Videos</span>
+                  <span>🔗 Enlaces</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="process-step">
+          <div class="step-number">3</div>
+          <div class="step-content">
+            <h4>Clasificación (Ranking)</h4>
+            <p>Al buscar, el motor aplica algoritmos para ordenar las páginas más relevantes según cientos de factores.</p>
+            <div class="step-visual">
+              <div class="ranking-visual">
+                <div class="rank-item">🥇 Relevancia</div>
+                <div class="rank-item">🥈 Autoridad</div>
+                <div class="rank-item">🥉 Experiencia</div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="process-step">
+          <div class="step-number">4</div>
+          <div class="step-content">
+            <h4>Presentación</h4>
+            <p>Los resultados se muestran en una página con títulos, descripciones, enlaces y elementos enriquecidos como imágenes o respuestas directas.</p>
+            <div class="step-visual">
+              <div class="result-visual">
+                <div class="mock-result">
+                  <div class="result-title-demo">Título del resultado</div>
+                  <div class="result-url-demo">www.ejemplo.com/pagina</div>
+                  <div class="result-desc-demo">Descripción breve del contenido...</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="seguridad" class="security-section section-pad">
+      <div class="section-heading reveal"><div><p class="eyebrow">05 · Protección</p><h2>Navega con <em>seguridad</em></h2></div><p class="section-note">Consejos prácticos para proteger tu privacidad y datos mientras navegas.</p></div>
+      
+      <div class="security-grid reveal">
+        <div class="security-card">
+          <div class="security-icon">🔐</div>
+          <h4>Contraseñas seguras</h4>
+          <p>Usa un gestor de contraseñas. Cada sitio debe tener una contraseña única y compleja (mínimo 12 caracteres con símbolos).</p>
+        </div>
+        <div class="security-card">
+          <div class="security-icon">🛡️</div>
+          <h4>HTTPS siempre</h4>
+          <p>Verifica que la URL comience con https:// (candado cerrado). Nunca ingreses datos personales en sitios sin HTTPS.</p>
+        </div>
+        <div class="security-card">
+          <div class="security-icon">🚫</div>
+          <h4>Evita phishing</h4>
+          <p>No hagas clic en enlaces sospechosos de emails. Verifica siempre la URL antes de ingresar credenciales.</p>
+        </div>
+        <div class="security-card">
+          <div class="security-icon">🔄</div>
+          <h4>Actualizaciones</h4>
+          <p>Mantén tu navegador actualizado. Las actualizaciones corrigen vulnerabilidades de seguridad críticas.</p>
+        </div>
+        <div class="security-card">
+          <div class="security-icon">🍪</div>
+          <h4>Gestión de cookies</h4>
+          <p>Rechaza cookies de rastreo cuando sea posible. Usa modo incógnito para búsquedas sensibles.</p>
+        </div>
+        <div class="security-card">
+          <div class="security-icon">🌐</div>
+          <h4>VPN para búsquedas</h4>
+          <p>Una VPN encripta tu tráfico y oculta tu ubicación real. Útil en redes WiFi públicas.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer section-pad"><div class="footer-mark">RASTREA<br><b>MEJOR</b></div><p>Una guía visual para investigar con más intención.</p><div><a href="https://gs.statcounter.com/browser-market-share" target="_blank" rel="noreferrer">StatCounter ↗</a><a href="https://support.google.com/websearch/answer/136861" target="_blank" rel="noreferrer">Google Search Help ↗</a></div></footer>
+  <script src="app.js"></script>
+</body>
+</html>
